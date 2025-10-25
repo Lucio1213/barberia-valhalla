@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALHALLA Barbershop - Citas y Servicios</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">VALHALLA</div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#barberos">Barberos</a></li>
+            <li><a href="#citas">Reservar Cita</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a href="https://wa.me/qr/FXVMRLOFOPFVD1" target="_blank" class="cta-whatsapp">WhatsApp</a>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>EL ESTILO QUE MERECES.</h1>
+            <p>Barbería clásica y profesional en Pachuca.</p>
+            <div class="hero-buttons">
+                <a href="#citas" class="btn primary">Reservar Cita</a>
+                <a href="https://wa.me/qr/FXVMRLOFOPFVD1" target="_blank" class="btn secondary">WhatsApp</a>
+            </div>
+            <button id="admin-citas-btn" class="btn admin-btn">Ver Citas (Admin)</button>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="servicios" class="container">
+        <h2>💈 Nuestros Servicios</h2>
+        <div class="grid-servicios">
+            <div class="servicio-card">
+                <h3>Corte</h3>
+                <p>Tiempo: 45 minutos</p>
+                <p class="precio">$150</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Corte + Ceja</h3>
+                <p>Tiempo: 50 minutos</p>
+                <p class="precio">$170</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Barba</h3>
+                <p>Tiempo: 30 minutos</p>
+                <p class="precio">$120</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Corte + Barba</h3>
+                <p>Tiempo: 1 hora</p>
+                <p class="precio">$240</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Corte de Niño</h3>
+                <p>Tiempo: 45 minutos</p>
+                <p class="precio">$120</p>
+            </div>
+            <div class="servicio-card">
+                <h3>Mascarilla de Puntos Negros</h3>
+                <p>Tiempo: 30 minutos</p>
+                <p class="precio">$60</p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="barberos" class="container">
+        <h2>✂️ Nuestros Barberos</h2>
+        <div class="grid-barberos">
+            <div class="barbero-card">
+                
+                <h3>Christopher</h3>
+                <p>Barbero profesional</p>
+                <p>7 años de experiencia</p>
+            </div>
+            <div class="barbero-card">
+                
+                <h3>Alfredo</h3>
+                <p>Barbero profesional</p>
+                <p>3 años de experiencia</p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="citas" class="container">
+        <h2>🗓️ Agendar Cita</h2>
+        <form id="cita-form">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" required>
+            </div>
+            <div class="form-group">
+                <label for="barbero">Barbero</label>
+                <select id="barbero" name="barbero" required>
+                    <option value="" disabled selected>Selecciona un barbero</option>
+                    <option value="Christopher">Christopher</option>
+                    <option value="Alfredo">Alfredo</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="servicio">Servicio</label>
+                <select id="servicio" name="servicio" required>
+                    <option value="" disabled selected>Selecciona un servicio</option>
+                    <option value="Corte ($150 / 45 min)">Corte ($150 / 45 min)</option>
+                    <option value="Corte + Ceja ($170 / 50 min)">Corte + Ceja ($170 / 50 min)</option>
+                    <option value="Barba ($120 / 30 min)">Barba ($120 / 30 min)</option>
+                    <option value="Corte + Barba ($240 / 1 hr)">Corte + Barba ($240 / 1 hr)</option>
+                    <option value="Corte de Niño ($120 / 45 min)">Corte de Niño ($120 / 45 min)</option>
+                    <option value="Mascarilla ($60 / 30 min)">Mascarilla de Puntos Negros ($60 / 30 min)</option>
+                </select>
+            </div>
+            <div class="form-group half-width">
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+            <div class="form-group half-width">
+                <label for="hora">Hora</label>
+                <input type="time" id="hora" name="hora" required>
+            </div>
+            <div class="form-group">
+                <label for="metodo_pago">Método de Pago</label>
+                <select id="metodo_pago" name="metodo_pago" required>
+                    <option value="Pagar en el momento">Pagar en el momento (al reservar)</option>
+                    <option value="Pagar en la barberia">Pagar en la barbería (efectivo/tarjeta)</option>
+                </select>
+            </div>
+            <button type="submit" class="btn primary full-width">Reservar Cita</button>
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="contacto" class="container">
+        <h2>📍 Contacto y Horarios</h2>
+
+        <div class="grid-contacto">
+            <div class="info-contacto">
+                <h3>Horarios</h3>
+                <p>Lunes a Viernes: **11:00 am - 7:00 pm**</p>
+                <p>Sábados: **10:00 am - 6:00 pm**</p>
+                <p>Domingos: **Cerrado**</p>
+
+                <h3>Teléfonos</h3>
+                <p>**771 340 7194**</p>
+                <p>**771 394 7325**</p>
+
+                <h3>Dirección</h3>
+                <p>Manuel Vargas Cataño, San Antonio, 42083 Pachuca de Soto, Hgo.</p>
+
+                <h3>Síguenos en nuestras Redes Sociales</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/barberia_valhalla_?igsh=cWE3YnBrYW1xb2Z0" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@_chriscuts_?_t=ZS-90r4LC8JyUi&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/qr/FXVMRLOFOPFVD1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="mapa">
+                <h3>Ubicación</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1197.8016487195708!2d-98.79973872242095!3d20.106591741639918!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d109f056d56d15%3A0xc665191823795b9d!2sManuel%20Vargas%20Cata%C3%B1o%2C%20San%20Antonio%2C%2042083%20Pachuca%20de%20Soto%2C%20Hgo.!5e0!3m2!1ses-419!2smx!4v1700000000000!5m2!1ses-419!2smx" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 VALHALLA Barbershop. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById('cita-form');
+        const adminBtn = document.getElementById('admin-citas-btn');
+
+        // Código de envío del formulario
+        const handleSubmit = async (e) => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            try {
+                // Envío al endpoint de Readdy.ai
+                const response = await fetch(
+                    'https://readdy.ai/api/form/d3tun0h55ieogu7sih0g',
+                    {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded',
+                        },
+                        body: new URLSearchParams(formData).toString(),
+                    }
+                );
+                
+                // NOTA: El servicio readdy.ai es quien registra la cita en "base de datos".
+                // Para la funcionalidad que pides, es necesario que readdy.ai
+                // te proporcione una forma de visualizar las citas (un panel de administración).
+
+                if (response.ok) {
+                    // Obtener datos para WhatsApp
+                    const nombre = formData.get('nombre');
+                    const telefono = formData.get('telefono');
+                    const barbero = formData.get('barbero');
+                    const servicio = formData.get('servicio');
+                    const fecha = formData.get('fecha');
+                    const hora = formData.get('hora');
+                    const metodoPago = formData.get('metodo_pago');
+
+                    // Mensaje de confirmación para el cliente
+                    alert('¡Cita reservada exitosamente! Se te redirigirá a WhatsApp para confirmar.');
+
+                    // Mensaje de notificación para el propietario (al QR de WhatsApp)
+                    const mensajePropietario = `🗓️ NUEVA CITA AGENDADA\n\n👤 Cliente: ${nombre}\n📞 Teléfono: ${telefono}\n✂️ Barbero: ${barbero}\n💼 Servicio: ${servicio}\n📅 Fecha: ${fecha}\n⏰ Hora: ${hora}\n💳 Pago: ${metodoPago}`;
+                    
+                    // Enlace de WhatsApp para el propietario (usando el enlace QR proporcionado)
+                    const whatsappUrlPropietario = `https://wa.me/qr/FXVMRLOFOPFVD1?text=${encodeURIComponent(mensajePropietario)}`;
+                    
+                    // Abrir la URL de WhatsApp en una nueva pestaña
+                    window.open(whatsappUrlPropietario, '_blank');
+                    
+                    // Opcionalmente, resetear el formulario
+                    e.target.reset();
+
+                } else {
+                     alert('Error al enviar la cita al servidor. Por favor revisa los datos.');
+                }
+            } catch (error) {
+                alert('Error de conexión al reservar la cita. Por favor intenta nuevamente.');
+            }
+        };
+
+        // Event listener para el formulario
+        form.addEventListener('submit', handleSubmit);
+        
+        // Funcionalidad simulada para el botón de administración
+        adminBtn.addEventListener('click', () => {
+            alert('Esta es una sección de administración. Para ver las citas agendadas de forma segura y real, necesitarías un sistema de backend (servidor) conectado a una base de datos.');
+            // Aquí iría el código para redirigir a un panel de administración real y seguro
+        });
+
+    </script>
+</body>
+</html>
